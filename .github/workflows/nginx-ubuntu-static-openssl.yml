@@ -53,6 +53,9 @@ jobs:
           --with-http_ssl_module \
           --with-http_v2_module \
           --with-http_gzip_static_module \
+          --with-stream \
+          --with-stream_ssl_module \
+          --with-stream_ssl_preread_module \
           --with-pcre \
           --with-openssl=../openssl-src \
           --with-openssl-opt=no-shared
