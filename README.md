@@ -32,9 +32,9 @@ sudo apt install -y curl file libpcre3
 
 ```bash
 curl -fsSL \
-  https://raw.githubusercontent.com/rakersfu/nginx/main/install_nginx_from_gitee_systemd.sh \
-  -o install_nginx_from_gitee_systemd.sh
-sudo bash install_nginx_from_gitee_systemd.sh
+  https://raw.githubusercontent.com/rakersfu/nginx/main/install_nginx_from_gitee_standalone.sh \
+  -o install_nginx_from_gitee_standalone.sh.sh
+sudo bash install_nginx_from_gitee_standalone.sh.sh
 ```
 
 该脚本从 Gitee 下载 Nginx 二进制文件和 `mime.types`，安装后会测试配置、创建并启用 `nginx.service`，然后启动服务。**注意：脚本下载地址独立于上面的 GitHub Actions Release**；脚本当前使用的二进制发布地址为 Gitee 上的 `v1.30.7/nginx`。
